@@ -32,6 +32,16 @@ Then move to the topic subscriptions section and then subscribe to the topic ass
 
 If successful the Indigo device should show a green status indicator, and have the status "Connected 0", the "last_payload" device state should have the MQTT JSON Payload from your smart meter, and it should update every few seconds.
 
+## Configuring a Message Trigger
+
+The MQTT Connector plugin can also create a trigger when a new message arrives, and this mechanism is used to pass the message to the plugin.  Setup as shown below.
+
+![Trigger Configuration](https://user-images.githubusercontent.com/12731595/82804192-c3b6f400-9e79-11ea-8c10-9515942c5147.png)
+
+Finally in the trigger actions define the following
+
+![Trigger Action Config](https://user-images.githubusercontent.com/12731595/82804329-ff51be00-9e79-11ea-9f93-c133913c4817.png)
+
 
 
 
