@@ -24,6 +24,15 @@ First create a Glowmarkt MQTT Broker device, with the model "MQTT Broker"
 
 Then in the device configuration page, first select the "Connection Info" section and enter the information as follows
 
+![Connection Info Section](https://user-images.githubusercontent.com/12731595/82802911-95381980-9e77-11ea-800e-2725466bf2fb.png)
+
+Then move to the topic subscriptions section and then subscribe to the topic associated with your device using the hardware identifier (it is in the MQTT details you will be supplied, or in the devices section of the bright app.  It is a long HEX number obscured below).
+
+![Topic Subscriptions Section](https://user-images.githubusercontent.com/12731595/82803736-f4e2f480-9e78-11ea-87cd-55a4bdc70e1a.png)
+
+If successful the Indigo device should show a green status indicator, and have the status "Connected 0", the "last_payload" device state should have the MQTT JSON Payload from your smart meter, and it should update every few seconds.
+
+
 
 
 
