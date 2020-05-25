@@ -38,9 +38,22 @@ The MQTT Connector plugin can also create a trigger when a new message arrives, 
 
 ![Trigger Configuration](https://user-images.githubusercontent.com/12731595/82804192-c3b6f400-9e79-11ea-8c10-9515942c5147.png)
 
-Finally in the trigger actions define the following
+Then in the trigger actions define the following
 
 ![Trigger Action Config](https://user-images.githubusercontent.com/12731595/82804329-ff51be00-9e79-11ea-9f93-c133913c4817.png)
+
+Where the Device is the broker device you created earlier.
+
+And the last step is to define the message type (This is the name the MQTT connector uses to tag the message)
+
+![Configure Queue Last Message](https://user-images.githubusercontent.com/12731595/82804470-4770e080-9e7a-11ea-8cbc-53e857f1e1da.png)
+
+## Configuring the Glowmarkt Plugin
+
+You can now move onto to configuring the plugin itself.  The plugin has no top level configuration options, everything is done at the device level, so first create a device.  In the device configuration you select the MQTT broker you created earlier.  If you also have the Octopus Energy Plugin and a Tariff device defined then you can tick the checkbox to associate it to your smart meter.  Again select the relevant tariff device and the actual costs will be dynamically calculated (a notional cost per hour based on the current rate and the instaneous energy usage).
+
+![Smart Meter Config](https://user-images.githubusercontent.com/12731595/82805132-6623a700-9e7b-11ea-99d6-6f1ef4d841a5.png)
+
 
 
 
