@@ -48,11 +48,26 @@ And the last step is to define the message type (This is the name the MQTT conne
 
 ![Configure Queue Last Message](https://user-images.githubusercontent.com/12731595/82804470-4770e080-9e7a-11ea-8cbc-53e857f1e1da.png)
 
+Note: When this is running you may wish to tick the "Hide trigger executions in Event Log" box so your event log is not flooded with messages.
+
 ## Configuring the Glowmarkt Plugin
 
-You can now move onto to configuring the plugin itself.  The plugin has no top level configuration options, everything is done at the device level, so first create a device.  In the device configuration you select the MQTT broker you created earlier.  If you also have the Octopus Energy Plugin and a Tariff device defined then you can tick the checkbox to associate it to your smart meter.  Again select the relevant tariff device and the actual costs will be dynamically calculated (a notional cost per hour based on the current rate and the instaneous energy usage).
+You can now move onto to configuring the plugin itself.  The plugin has no top level configuration options, everything is done at the device level, so first create a device.  In the device configuration you select the MQTT broker you created earlier.  If you also have the Octopus Energy Plugin and a Tariff device defined then you can tick the checkbox to associate it to your smart meter.  Again select the relevant tariff device and the actual costs will be dynamically calculated (a notional cost per hour based on the current rate and the instaneous energy usage).  It is notional as the rate does change every 30 minutes, but I feel the cost per hour is a reasonable baseline to compare running costs at a given point in time.
 
 ![Smart Meter Config](https://user-images.githubusercontent.com/12731595/82805132-6623a700-9e7b-11ea-99d6-6f1ef4d841a5.png)
+
+And the configuration is done.
+
+## Using the plugin
+
+You can trigger on any of the device states shown below
+
+![Plugin Triggers](https://user-images.githubusercontent.com/12731595/82805518-0ed20680-9e7c-11ea-82ed-71701ad6f46f.png)
+
+for example, if your current consumption exceeds 5kW, send a pushover notification to the family !
+
+![Annoy the kids](https://user-images.githubusercontent.com/12731595/82805850-9d468800-9e7c-11ea-9994-6557c7e5492d.png))
+
 
 
 
