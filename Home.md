@@ -66,6 +66,26 @@ If you initially just want to use MQTT, then you will need to select the checkbo
 
 ![Plugin Config](https://user-images.githubusercontent.com/12731595/83940308-7d4b8880-a7db-11ea-8b9f-374ca4dcdf75.png)
 
+You will need to add you credentials that you used earlier, and that you use within the bright app.  As the configuration is saved it will check the validity of your credentials, and at that point cache which meter resources are available (as well as storing an API authentication token).  Important Note, if you change the password on your Glowmarkt/Bright account you will need to update it in both the MQTT plugin and here.
+
+If the dialogue saves, then you have successfully authenticated.
+
+## Creating a consumption device.
+
+The Data supplied for each meter type (gas or electricity) is delivered in either kWh or pence.  If you inform Hildebrand support that you are on the Agile tariff they will supply the costs at the actual variable rate through the API, so the costs can reconcile directly to your bill (rather than the fixed rate that the meter knows).
+
+When you create a "Glowmarkt Daily Consumption" device, you will be asked to select the resource type, which will be a choice of Gas or Electricity, and consumption or cost.  If you have electricity and gas smart meters that would give you four choices, or only two if you just have electricity.
+
+![device config](https://user-images.githubusercontent.com/12731595/83940988-acfc8f80-a7df-11ea-80be-b7c3a8479735.png) 
+
+At this stage, the device is simply a placeholder, you need to associate it with an action to populate it with the appropriate data. Given the different devices will need to be refreshed at different times depending on your use case my current approach is to refresh via a device action and schedules.
+
+### Creating the refresh action
+
+![refresh action](https://user-images.githubusercontent.com/12731595/83941142-e2ee4380-a7e0-11ea-94a4-8dbe5588d614.png)
+
+You then need to select the consumption device you wish to refresh, and finally choose the option for either todays (if you have a CAD hardware device) or Yesterdays if you do not.  The "today" devices can be refreshed on an Indigo schedule every 30 minutes, which is the frequency the meter reports consumption, and you will build a cumulative usage for cost/or consumption through the day.  The yesterday rates are also useful for graphing historical usage.
+
 ## Using the plugin
 
 ![states and devices](https://user-images.githubusercontent.com/12731595/83940564-0fa05c00-a7dd-11ea-939e-3ab9797e5827.png)
