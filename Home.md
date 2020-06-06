@@ -68,7 +68,9 @@ If you initially just want to use MQTT, then you will need to select the checkbo
 
 ## Using the plugin
 
-You can trigger on any of the device states shown below
+![states and devices](https://user-images.githubusercontent.com/12731595/83940564-0fa05c00-a7dd-11ea-939e-3ab9797e5827.png)
+
+You can trigger on any of the device states shown above
 
 ![Plugin Triggers](https://user-images.githubusercontent.com/12731595/82805518-0ed20680-9e7c-11ea-82ed-71701ad6f46f.png)
 
