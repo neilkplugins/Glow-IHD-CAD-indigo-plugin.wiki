@@ -12,7 +12,7 @@ During the registration process you will be asked if you wish to add API access 
 
 Once you have this you can setup the plugin.
 
-## Configuring the Plugin
+## Configuring the Plugin if you have a GlowStick or IHD/CAD (highly recommended)
 
 The first step in this process is actually to download flyingdivers MQTT Connector plugin http://www.indigodomo.com/pluginstore/211/ 
 
@@ -52,11 +52,19 @@ Note: When this is running you may wish to tick the "Hide trigger executions in 
 
 ## Configuring the Glowmarkt Plugin
 
-You can now move onto to configuring the plugin itself.  The plugin has no top level configuration options, everything is done at the device level, so first create a device.  In the device configuration you select the MQTT broker you created earlier.  If you also have the Octopus Energy Plugin and a Tariff device defined then you can tick the checkbox to associate it to your smart meter.  Again select the relevant tariff device and the actual costs will be dynamically calculated (a notional cost per hour based on the current rate and the instaneous energy usage).  It is notional as the rate does change every 30 minutes, but I feel the cost per hour is a reasonable baseline to compare running costs at a given point in time.
+You can now move onto to configuring the plugin itself.
+
+![Plugin Config](https://user-images.githubusercontent.com/12731595/83940395-c7346e80-a7db-11ea-982c-9307cb0044a6.png)
+
+If you initially just want to use MQTT, then you will need to select the checkbox in the dialog above (this allows people without the hardware to use the plugin)
+
+ Now we need to  create a device.  In the device configuration you select the MQTT broker you created earlier.  If you also have the Octopus Energy Plugin and a Tariff device defined then you can tick the checkbox to associate it to your smart meter.  Again select the relevant tariff device and the actual costs will be dynamically calculated (a notional cost per hour based on the current rate and the instaneous energy usage).  It is notional as the rate does change every 30 minutes, but I feel the cost per hour is a reasonable baseline to compare running costs at a given point in time.
 
 ![Smart Meter Config](https://user-images.githubusercontent.com/12731595/82805132-6623a700-9e7b-11ea-99d6-6f1ef4d841a5.png)
 
-And the configuration is done.
+## Configuring the Plugin for API Access (for historical data and if you do not have any hardware to access local data)
+
+![Plugin Config](https://user-images.githubusercontent.com/12731595/83940308-7d4b8880-a7db-11ea-8b9f-374ca4dcdf75.png)
 
 ## Using the plugin
 
