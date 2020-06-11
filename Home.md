@@ -64,13 +64,15 @@ If you initially just want to use MQTT, then you will need to select the checkbo
 
 ## Configuring the Plugin for API Access (for historical data and if you do not have any hardware to access local data)
 
-![Plugin Config](https://user-images.githubusercontent.com/12731595/83940308-7d4b8880-a7db-11ea-8b9f-374ca4dcdf75.png)
+![Plugin Config](https://user-images.githubusercontent.com/12731595/84432917-69fa4c00-ac25-11ea-851b-e0d0b176649f.png)
 
 You will need to add you credentials that you used earlier, and that you use within the bright app.  As the configuration is saved it will check the validity of your credentials, and at that point cache which meter resources are available (as well as storing an API authentication token).  Important Note, if you change the password on your Glowmarkt/Bright account you will need to update it in both the MQTT plugin and here.
 
+You can leave the Polling Frequency in Minutes to the default of 10, but this will change the refresh frequency of API generated devices.
+
 If the dialogue saves, then you have successfully authenticated.
 
-## Creating a consumption device.
+## Creating a Consumption Device.
 
 The Data supplied for each meter type (gas or electricity) is delivered in either kWh or pence.  If you inform Hildebrand support that you are on the Agile tariff they will supply the costs at the actual variable rate through the API, so the costs can reconcile directly to your bill (rather than the fixed rate that the meter knows).
 
@@ -84,7 +86,7 @@ You then configure the device to update either with todays rates (which will pop
 
 ## Using the plugin
 
-![states and devices](https://user-images.githubusercontent.com/12731595/83940564-0fa05c00-a7dd-11ea-939e-3ab9797e5827.png)
+![states and devices](https://user-images.githubusercontent.com/12731595/84432481-c27d1980-ac24-11ea-94fa-b5c7f45b5393.png)
 
 You can trigger on any of the device states shown above
 
