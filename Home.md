@@ -94,7 +94,7 @@ You can trigger on any of the device states shown above
 
 for example, if your current consumption exceeds 5kW, send a pushover notification to the family !
 
-![Annoy the kids](https://user-images.githubusercontent.com/12731595/82805850-9d468800-9e7c-11ea-9994-6557c7e5492d.png))
+![Annoy the kids](https://user-images.githubusercontent.com/12731595/82805850-9d468800-9e7c-11ea-9994-6557c7e5492d.png)
 
 
 
