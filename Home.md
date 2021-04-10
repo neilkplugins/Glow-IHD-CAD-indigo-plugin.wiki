@@ -68,7 +68,9 @@ If you initially just want to use MQTT, then you will need to select the checkbo
 
 You will need to add you credentials that you used earlier, and that you use within the bright app.  As the configuration is saved it will check the validity of your credentials, and at that point cache which meter resources are available (as well as storing an API authentication token).  Important Note, if you change the password on your Glowmarkt/Bright account you will need to update it in both the MQTT plugin and here.
 
-You can leave the Polling Frequency in Minutes to the default of 10, but this will change the refresh frequency of API generated devices.
+You can leave the Polling Frequency in Minutes to the default of 10, but this will change the refresh frequency of API generated devices. This should not be set lower than 5 minutes (I will add validation for this).
+
+NOTE: I need to update the images, but I have added an option to show the device state in £ or pence depending on your preference.  The device states themselves are always in pence, but the UI can show £ if you prefer.
 
 If the dialogue saves, then you have successfully authenticated.
 
