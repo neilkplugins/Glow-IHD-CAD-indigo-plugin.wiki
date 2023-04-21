@@ -111,7 +111,7 @@ I would then check that all is working using a tool like MQTT Explorer, when you
 
 You can then configure the MQTT Connector plugin to subscribe to the Glow Message, first of all create a MQTT Connector device of the model "MQTT Broker", then in the "Connection Info" section of the device configuration enter the details for the broker your IHD/CAD is connected to.
 
-![MQTT Broker Plugin Configuration by topic](https://user-images.githubusercontent.com/12731595/233681880-f47206fd-7564-45f9-b6c5-5aab5bc79f66.png)
+![MQTT Broker Plugin Configuration by topic](https://user-images.githubusercontent.com/12731595/233683358-4864ca51-7626-4a52-9fd9-3874c7deca5b.png)
 
 
 
