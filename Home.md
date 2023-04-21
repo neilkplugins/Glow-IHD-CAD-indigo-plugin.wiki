@@ -107,7 +107,7 @@ On the IHD/CAD you add the broker details via the settings menu ( Metering - MQT
 
 I would then check that all is working using a tool like MQTT Explorer, when you should see something like 
 
-![MQTT explorer showing glow messages](https://user-images.githubusercontent.com/12731595/233681478-ee249ef4-11cb-4065-9703-946adc502633.png)
+![MQTT explorer showing glow messages](https://user-images.githubusercontent.com/12731595/233683358-4864ca51-7626-4a52-9fd9-3874c7deca5b.png)
 
 You can then configure the MQTT Connector plugin to subscribe to the Glow Message, first of all create a MQTT Connector device of the model "MQTT Broker", then in the "Connection Info" section of the device configuration enter the details for the broker your IHD/CAD is connected to.
 
