@@ -121,7 +121,7 @@ Now create a trigger configured as shown in the image
 
 And then in the event settings configure it as shown, using the name of the Broker Plugin device you created in the earlier step.
 
-![Topic matches](https://user-images.githubusercontent.com/12731595/233684608-06710691-9ad7-4ded-89fb-5ae25dd96aff.png)
+![Topic matches](https://user-images.githubusercontent.com/12731595/233686036-577255a0-d84c-43f4-b267-1dd25117f471.png)
 
 Finally you can create the smart meter device by creating "Glowmarkt Smart Meter MQTT Local" device and selecting the name of the broker plugin device. 
 
