@@ -125,7 +125,7 @@ And then in the event settings configure it as shown, using the name of the Brok
 
 Finally you can create the smart meter device by creating "Glowmarkt Smart Meter MQTT Local" device and selecting the name of the broker plugin device. 
 
-![Smart meter device](https://user-images.githubusercontent.com/12731595/233685050-509d1585-b705-4a82-bc1a-e2bd71bc9c13.png)
+![Smart meter device](https://user-images.githubusercontent.com/12731595/233686685-604a3ce2-d226-4aac-87c6-aa6b1dce3454.png)
 
 This should now give you the live data.
 
