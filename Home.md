@@ -117,7 +117,7 @@ You can then setup the topic subscriptions as detailed below
 
 Now create a trigger configured as shown in the image
 
-![Trigger config](https://user-images.githubusercontent.com/12731595/233684236-d28819ca-6b52-49b0-addc-f2f6546ab9a0.png)
+![Trigger config](https://user-images.githubusercontent.com/12731595/233686036-577255a0-d84c-43f4-b267-1dd25117f471.png)
 
 And then in the event settings configure it as shown, using the name of the Broker Plugin device you created in the earlier step.
 
