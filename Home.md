@@ -111,7 +111,23 @@ I would then check that all is working using a tool like MQTT Explorer, when you
 
 You can then configure the MQTT Connector plugin to subscribe to the Glow Message, first of all create a MQTT Connector device of the model "MQTT Broker", then in the "Connection Info" section of the device configuration enter the details for the broker your IHD/CAD is connected to.
 
+You can then setup the topic subscriptions as detailed below
+
 ![MQTT Broker Plugin Configuration by topic](https://user-images.githubusercontent.com/12731595/233681880-f47206fd-7564-45f9-b6c5-5aab5bc79f66.png)
+
+Now create a trigger configured as shown in the image
+
+![Trigger config](https://user-images.githubusercontent.com/12731595/233684236-d28819ca-6b52-49b0-addc-f2f6546ab9a0.png)
+
+And then in the event settings configure it as shown, using the name of the Broker Plugin device you created in the earlier step.
+
+https://user-images.githubusercontent.com/12731595/233684608-06710691-9ad7-4ded-89fb-5ae25dd96aff.png
+
+Finally you can create the smart meter device by creating "Glowmarkt Smart Meter MQTT Local" device and selecting the name of the broker plugin device. 
+
+![Smart meter device](https://user-images.githubusercontent.com/12731595/233685050-509d1585-b705-4a82-bc1a-e2bd71bc9c13.png)
+
+This should now give you the live data.
 
 
 
