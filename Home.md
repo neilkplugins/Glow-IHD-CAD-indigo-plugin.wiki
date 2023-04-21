@@ -99,6 +99,19 @@ for example, if your current consumption exceeds 5kW, send a pushover notificati
 ![Annoy the kids](https://user-images.githubusercontent.com/12731595/82805850-9d468800-9e7c-11ea-9994-6557c7e5492d.png)
 
 
+## Configuring with the new Local MQTT capability
+
+First of all you will need to configure the CAD/IHD or your glowstick to your preferred local broker.  I use mosquitto running on a Pi (which also runs the Zigbee2MQTT) but you could run one on your Indigo server or use the MQTT broker plugin.
+
+On the IHD/CAD you add the broker details via the settings menu ( Metering - MQTT )
+
+I would then check that all is working using a tool like MQTT Explorer, when you should see something like 
+
+![MQTT explorer showing glow messages](https://user-images.githubusercontent.com/12731595/233681478-ee249ef4-11cb-4065-9703-946adc502633.png)
+
+You can then configure the MQTT Connector plugin to subscribe to the Glow Message, first of all create a MQTT Connector device of the model "MQTT Broker", then in the "Connection Info" section of the device configuration enter the details for the broker your IHD/CAD is connected to.
+
+![MQTT Broker Plugin Configuration by topic](https://user-images.githubusercontent.com/12731595/233681880-f47206fd-7564-45f9-b6c5-5aab5bc79f66.png)
 
 
 
